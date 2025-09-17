@@ -1,0 +1,27 @@
+{
+  "name": "bittensor-volume-tracker",
+  "version": "1.0.0",
+  "description": "Track historical volumes for Bittensor subnet tokens",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "track": "tsx src/index.ts track",
+    "export": "tsx src/index.ts export",
+    "update": "tsx src/index.ts update"
+  },
+  "keywords": ["bittensor", "cryptocurrency", "volume", "tracking"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "commander": "^11.1.0",
+    "csv-writer": "^1.6.0",
+    "date-fns": "^3.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

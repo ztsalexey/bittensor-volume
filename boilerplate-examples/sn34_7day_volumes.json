@@ -1,0 +1,67 @@
+{
+  "token": {
+    "id": "bitmind",
+    "symbol": "SN34",
+    "name": "BitMind",
+    "current_price": 6.6,
+    "market_cap": 15726689,
+    "market_cap_rank": 1520
+  },
+  "period": "7_days",
+  "generated_at": "2025-09-16T23:56:10.334Z",
+  "volume_history": [
+    {
+      "date": "2025-09-09",
+      "timestamp": 1757462400000,
+      "volume_24h": 389176,
+      "volume_millions": 0.39
+    },
+    {
+      "date": "2025-09-10",
+      "timestamp": 1757548800000,
+      "volume_24h": 262344,
+      "volume_millions": 0.26
+    },
+    {
+      "date": "2025-09-11",
+      "timestamp": 1757635200000,
+      "volume_24h": 371850,
+      "volume_millions": 0.37
+    },
+    {
+      "date": "2025-09-12",
+      "timestamp": 1757721600000,
+      "volume_24h": 200450,
+      "volume_millions": 0.2
+    },
+    {
+      "date": "2025-09-13",
+      "timestamp": 1757808000000,
+      "volume_24h": 403136,
+      "volume_millions": 0.4
+    },
+    {
+      "date": "2025-09-14",
+      "timestamp": 1757894400000,
+      "volume_24h": 37660,
+      "volume_millions": 0.04
+    },
+    {
+      "date": "2025-09-15",
+      "timestamp": 1757980800000,
+      "volume_24h": 139262,
+      "volume_millions": 0.14
+    },
+    {
+      "date": "2025-09-16",
+      "timestamp": 1758066969000,
+      "volume_24h": 46203,
+      "volume_millions": 0.05
+    }
+  ],
+  "statistics": {
+    "average": 231260.125,
+    "maximum": 403136,
+    "minimum": 37660
+  }
+}
